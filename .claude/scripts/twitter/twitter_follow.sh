@@ -7,10 +7,10 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Load credentials from MCP config or environment
-API_KEY="${API_KEY:-TN7acvy3pm5XPwNGIfgeAujCz}"
-API_SECRET="${API_SECRET_KEY:-BSxoF9qKXnuskFd1VM0v6zht0AQCX69VZB7qitN9FB5Q27xS37}"
+API_KEY="${API_KEY:?API_KEY not set}"
+API_SECRET="${API_SECRET_KEY:?API_SECRET_KEY not set}"
 ACCESS_TOKEN="${ACCESS_TOKEN:-${TWITTER_ACCESS_TOKEN}}"
-ACCESS_TOKEN_SECRET="${ACCESS_TOKEN_SECRET:-NMkhuQyr5wf0sXD5CptoCdBWNn7KaWTeG5V8N1PAu7INH}"
+ACCESS_TOKEN_SECRET="${ACCESS_TOKEN_SECRET:?ACCESS_TOKEN_SECRET not set}"
 
 # Our user ID (the creator's account)
 MY_USER_ID="${TWITTER_USER_ID}"
