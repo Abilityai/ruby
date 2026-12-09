@@ -279,7 +279,7 @@ classified=$(echo "$results" | jq '...')  # See formula above
 
 Bearer Token is stored in `twitter_config.sh`:
 ```bash
-BEARER_TOKEN="AAAAAAAAAAAAAAAAAAAAAO1olQEAAAAAsma6TNHWHrmlre%2FSjYj6m1T5VuI%3D5rBajotvLnCKY43zSVycrhjteQpJyupVPpItOTIjaV85TlEaVJ"
+BEARER_TOKEN="<your bearer token>"
 ```
 
 This token provides read-only access to public tweets (OAuth 2.0 App-only auth).
