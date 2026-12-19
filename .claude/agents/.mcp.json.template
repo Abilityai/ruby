@@ -5,7 +5,7 @@
       "args": [
         "-y",
         "--package",
-        "@cloudinary/asset-management",
+        "@cloudinary/asset-management@0.5.9",
         "--",
         "mcp",
         "start",
